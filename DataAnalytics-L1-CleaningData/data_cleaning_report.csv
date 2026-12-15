@@ -1,0 +1,5 @@
+Metric,Before Cleaning,After Cleaning
+Total Records,10000,9485
+Missing or Invalid Placeholder Values,10082,0
+Duplicate Rows,0,0
+Correct Data Types (out of 5),0,5
